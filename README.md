@@ -18,13 +18,18 @@ Pole pole.
 
 **Path**
 
-One-star location where all the needed systems and their roles are realigned, reset, reconfigured and restarted in pursuit of the mission.  
-Two-star location where all the needed systems and roles and their goals, actions and needs are mapped.  
-Three-star location where all the needed roles are meeting their goals.  
-Four-star location where all the needed roles are meeting their goals reliably.  
-Five-star location where all the needed roles are meeting their goals reliably and optimally.  
+One-star location where all the needed systems and their roles are realigned, reset, reconfigured and restarted in pursuit of the destination.  
+Two-star location where all the roles and their goals, actions and needs are mapped.  
+Three-star location where all the roles are meeting their goals.  
+Four-star location where all the roles are meeting their goals reliably.  
+Five-star location where all the roles are meeting their goals reliably and optimally.  
 
-**Mission Day One: Earth**
+**Mission Day One: Earth**. 
+
+Let’s take baby steps.  
+Let’s first get to a location in spacetime where our Earth System is playing a one-star human-baby role.  
+Let’s not forget to have fun playing the roles we love.  
+Pole pole.  
 
 **Where shall we go next?**
 
