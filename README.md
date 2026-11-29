@@ -27,7 +27,7 @@ Five-star location where all the roles are meeting their goals reliably and opti
 **Mission Day One: Earth**. 
 
 Let’s take baby steps.  
-Let’s first get to a location in spacetime where our Earth System is playing a one-star role.  
+Let’s first get to a location in spacetime where our Earth is a one-star system.  
 Let’s not forget to have fun playing the roles we love.  
 Pole pole.  
 
