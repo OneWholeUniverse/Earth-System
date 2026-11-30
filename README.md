@@ -34,15 +34,15 @@ Day One!
 
 **Where shall we go next?**
 
-Mission Day Two: Earth + **Moon**
+Mission Day Two: Earth + **Five-Star Moon System**?
 
-Mission Day Three: Earth + Moon + **Mars**
+Mission Day Three: Earth + Moon + **Mars System**?
 
-Mission Day Four: Earth + Moon + Mars + **Europa**?
+Mission Day Four: Earth + Moon + Mars + **Europa System**?
 
-Mission Day Five: Earth + Moon + Mars + Europa + **Titan**?
+Mission Day Five: Earth + Moon + Mars + Europa + **Titan System**?
 
-Mission Day Six: Earth + Moon + Mars + Europa + Titan + **Trappist-1e**?
+Mission Day Six: Earth + Moon + Mars + Europa + Titan + **Trappist-1 Systeme**?
 
 
 **And then where?**
