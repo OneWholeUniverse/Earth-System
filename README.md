@@ -5,7 +5,7 @@
 
 **Destination** 
 
-Location in spacetime where our universe is a five-star system of worlds.
+Location in spacetime where our universe is a five-star system.
 
 
 **Mission** 
