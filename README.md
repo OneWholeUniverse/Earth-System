@@ -10,26 +10,27 @@ Location in spacetime where our universe is a five-star system of worlds.
 
 **Mission** 
 
-Take the simplest, easiest and most fun path of least effort to the destination.    
-Record the stories of every role.  
+Take the simplest, easiest and most fun path of least effort to our destination.   
 Follow the need. Feel the need. Meet the need. Repeat.  
+Record the story of every role.  
 Pole pole.   
 
 
 **Path**
 
-One-star location where all the needed systems and their roles are realigned, reset, reconfigured and restarted in pursuit of the destination.  
-Two-star location where all the roles and their goals, actions and needs are mapped.  
-Three-star location where all the roles are meeting their goals.  
-Four-star location where all the roles are meeting their goals reliably.  
-Five-star location where all the roles are meeting their goals reliably and optimally.  
+One-star location where every needed role and its system are realigned, reset, reconfigured and restarted towards our destination.  
+Two-star location where every role and its system, goal, actions and needs are mapped.  
+Three-star location where every role is meeting its goal.  
+Four-star location where every role is meeting its goal reliably.  
+Five-star location where every role is meeting its goal reliably and optimally.  
 
-**Mission Day One: Earth**. 
+**Mission Day One: Five-Star Earth System**
 
 Let’s take baby steps.  
-Let’s first get to a location in spacetime where our Earth is a one-star system.  
-Let’s not forget to have fun playing the roles we love.  
-Pole pole.  
+Let’s reach our first waypoint in spacetime where our Earth is a one-star system.  
+On our way, let’s not forget to have fun playing the roles we love.  
+Pole pole.   
+Day One!
 
 **Where shall we go next?**
 
