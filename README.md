@@ -42,7 +42,7 @@ Mission Day Four: Earth + Moon + Mars + **Europa System**?
 
 Mission Day Five: Earth + Moon + Mars + Europa + **Titan System**?
 
-Mission Day Six: Earth + Moon + Mars + Europa + Titan + **Trappist-1 Systeme**?
+Mission Day Six: Earth + Moon + Mars + Europa + Titan + **Trappist-1 System**?
 
 
 **And then where?**
