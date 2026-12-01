@@ -16,7 +16,7 @@ Record the story of every role.
 Pole pole.   
 
 
-**Path**
+**Waypoints**
 
 One-star location where every needed role and its system are realigned, reset, reconfigured and restarted towards our destination.  
 Two-star location where every role and its system, goal, actions and needs are mapped.  
