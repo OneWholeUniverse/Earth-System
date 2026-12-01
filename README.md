@@ -10,7 +10,7 @@ Location in spacetime where our universe is a five-star system.
 
 **Mission** 
 
-Take the simplest, easiest and most fun path of least effort to our destination.   
+Take the simplest, easiest and most enjoyable path of least effort to our destination.   
 Follow the need. Feel the need. Meet the need. Repeat.  
 Record the story of every role.  
 Pole pole.   
@@ -28,7 +28,7 @@ Five-star location where every role is meeting its goal reliably and optimally.
 
 Let’s take baby steps.  
 Let’s reach our first waypoint in spacetime where our Earth is a one-star system.  
-On our way, let’s not forget to have fun playing the roles we love.  
+On our way, let’s not forget to enjoy playing the roles we love.  
 Pole pole.   
 Day One!
 
