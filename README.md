@@ -18,7 +18,7 @@ Pole pole.
 
 **Waypoints**
 
-One-star location where every needed role and its system are realigned, reset, reconfigured and restarted towards our destination.  
+One-star location where every needed role and its system are reset, realigned, reconfigured and restarted towards our destination.  
 Two-star location where every role and its system, goal, actions and needs are mapped.  
 Three-star location where every role is meeting its goal.  
 Four-star location where every role is meeting its goal reliably.  
