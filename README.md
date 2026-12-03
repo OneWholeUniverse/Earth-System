@@ -29,6 +29,8 @@ Five-star location where every role is meeting its goal reliably and optimally.
 Let’s take baby steps.  
 Let’s reach our first waypoint in spacetime where our Earth is a one-star system.  
 On our way, let’s not forget to enjoy playing the roles we love.  
+Pack a small bag.  
+Let’s go.  
 Pole pole.   
 Day One!
 
