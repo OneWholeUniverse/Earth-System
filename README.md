@@ -12,6 +12,7 @@ Location in spacetime where our universe is a five-star system.
 
 Take the simplest, easiest and most enjoyable path of least effort to our destination.   
 Follow the need. Feel the need. Meet the need. Repeat.  
+Play the roles we love.  
 Record the story of every role.  
 Pole pole.   
 
@@ -24,7 +25,7 @@ Three-star location where every role is meeting its goal.
 Four-star location where every role is meeting its goal reliably.  
 Five-star location where every role is meeting its goal reliably and optimally.  
 
-**Mission Day One: Five-Star Earth System**
+**Mission Zero Day One: Five-Star Earth System**
 
 Let’s take baby steps.  
 Let’s reach our first waypoint in spacetime where our Earth is a one-star system.  
@@ -36,21 +37,23 @@ Day One!
 
 **Where shall we go next?**
 
-Mission Day Two: Earth + **Five-Star Moon System**?
+Day Two:  + Moon System?
 
-Mission Day Three: Earth + Moon + **Mars System**?
+Day Three:  +  Mars System?
 
-Mission Day Four: Earth + Moon + Mars + **Europa System**?
+Day Four:  + Europa System?
 
-Mission Day Five: Earth + Moon + Mars + Europa + **Titan System**?
-
-Mission Day Six: Earth + Moon + Mars + Europa + Titan + **Trappist-1e System**?
+Day Five:  + Titan System?
 
 
 **And then where?**
 
-+LHS 1140 b?
+\+ K2-18b System?
 
-+Proxima Centauri b?
+\+ TRAPPIST-1e System?
+
+\+ LHS 1140 b System?
+
+\+ Proxima Centauri b System?
 
 ------------------------------------------------------------------------
