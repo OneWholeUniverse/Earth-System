@@ -1,6 +1,6 @@
 # Mission Zero Day One: Five-Star Earth System
 
-<img width="1536" height="1024" alt="our-baby-and-her-twenty-eight-queens" src="https://github.com/user-attachments/assets/6f095fad-f9b1-4249-9b44-79812f07bddf" />
+<img width="1536" height="1024" alt="our-baby-and-her-twenty-eight-queens" src="./images/our-baby-and-her-twenty-eight-queens.png" />
 
 ### Where are we going today?
 
