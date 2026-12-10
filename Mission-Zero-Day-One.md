@@ -4,7 +4,7 @@
 
 ### Where are we going today?
 
-#### Two-star location
+#### ⭐️ ⭐️ Mapped
 
 A location where we’ve mapped every needed role and its system, goal, actions and needs. 
 
@@ -12,33 +12,31 @@ Let’s meet our hero — our prime human-baby role.
 
 Her goal is to thrive and explore her universe. 
 
-Together, shall we discover the roles she needs?
+Shall we discover the roles she needs?
 
-**A baby and her twenty-eight queens.**
+**Our baby and her twenty-eight queens.**
 
 Love. Air. Water. Food. Cloth. Home. Land. Energy. Plant. Animal. Reproduction. Clean. Guard. Health. Design. Signal. Technology. Transport. Space. Wisdom. Academy. Fun. Art. Justice. Community. Test. Challenge. History.
 
-Every queen’s goal is to meet one of her needs.
+Every queen cares for one of her needs.
 
 *Follow her need. Feel her need. Meet her need. Repeat.*
 
 ---
 
-**A queen and her five chiefs**.
+**Our queen and her five chiefs.**
 
-Challenge. Design. Build. Test. Operate.
+Challenging. Designing. Building. Testing. Operating.
 
-Every chief’s goal is to meet one of her needs.
+A queen feels our hero’s need.
 
-The queen feels our hero’s need.
-
-The chief meets it.
+A chief meets the need.
 
 *Follow her need. Feel her need. Meet her need. Repeat.*
 
 ---
 
-**A chief and her five levels.** 
+**Our chief and her five levels.** 
 
 Training. Practicing. Proficient. Expert. Sensei. 
 
@@ -46,13 +44,19 @@ Training. Practicing. Proficient. Expert. Sensei.
 
 ---
 
-What role would you love to play?
+**Our role and her five waypoints.** 
 
-Shall we make it a five-star role together?
+Aligned. Mapped. Operational. Reliable. Optimal. 
 
 ---
 
-#### One-star location
+What role would you love to play?
+
+Shall we reach its a five-star waypoint together?
+
+---
+
+#### ⭐️ Aligned
 
 A location where every needed role and its system are reset, realigned and restarted towards our five-star universe.
 
