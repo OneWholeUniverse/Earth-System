@@ -1,6 +1,8 @@
-# Day One
+# Mission Zero Day One: Five-Star Earth System
 
-#### Where are we going today?
+<img width="1536" height="1024" alt="our-baby-and-her-twenty-eight-queens" src="https://github.com/user-attachments/assets/6f095fad-f9b1-4249-9b44-79812f07bddf" />
+
+### Where are we going today?
 
 #### Two-star location
 
