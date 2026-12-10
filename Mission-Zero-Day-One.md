@@ -16,7 +16,7 @@ Shall we discover the roles she needs?
 
 **Our baby and her twenty-eight queens.**
 
-Love. Air. Water. Food. Cloth. Home. Land. Energy. Plant. Animal. Reproduction. Clean. Guard. Health. Design. Signal. Technology. Transport. Space. Wisdom. Academy. Fun. Art. Justice. Community. Test. Challenge. History.
+Love. Air. Water. Food. Cloth. Home. Land. Energy. Plant. Animal. Seed. Clean. Guard. Health. Design. Signal. Technology. Transport. Space. Wisdom. Academy. Fun. Art. Justice. Community. Test. Challenge. History.
 
 Every queen cares for one of her needs.
 
@@ -52,7 +52,7 @@ Aligned. Mapped. Operational. Reliable. Optimal.
 
 What role would you love to play?
 
-Shall we reach its a five-star waypoint together?
+Shall we reach its five-star waypoint together?
 
 ---
 
@@ -76,7 +76,7 @@ If we can eat together, we can play together.
 
 If we can play together, we can enjoy this adventure together. 
 
-- [x]  We are at peace with each other
+- [x]  We are at peace with each other.
 
 **Two**
 
@@ -94,7 +94,7 @@ Together, let’s take another easy breath.
 
 Through the telescope of our mind, let’s look across spacetime towards our beautiful five-star universe.
 
-- [x]  We’ve realigned
+- [x]  We’ve realigned.
 
 **Zero** 
 
