@@ -14,7 +14,7 @@ Her goal is to thrive and explore her universe.
 
 Shall we discover the roles she needs?
 
-**Our baby and her twenty-eight queens.**
+**Our hero and her twenty-eight queens.**
 
 Love. Air. Water. Food. Cloth. Home. Land. Energy. Plant. Animal. Seed. Clean. Guard. Health. Design. Signal. Technology. Transport. Space. Wisdom. Academy. Fun. Art. Justice. Community. Test. Challenge. History.
 
