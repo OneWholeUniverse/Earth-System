@@ -50,9 +50,15 @@ Aligned. Mapped. Operational. Reliable. Optimal.
 
 ---
 
-What role would you love to play?
+**What role would you love to play?**
 
-Shall we reach its five-star waypoint together?
+See yourself playing your role at our destination.
+
+Describe what you see.
+
+Shall we reach it together?
+
+*Follow the need. Feel the need. Meet the need. Repeat.*
 
 ---
 
