@@ -31,8 +31,9 @@ Let’s take baby steps.
 On our way, let’s not forget to enjoy playing the roles we love.  
 Pack a small bag.  
 Let’s go.  
-Pole pole.   
-Day One!
+Pole pole.
+
+[Day One!](./Mission-Zero-Day-One.md)
 
 **Where shall we go next?**
 
