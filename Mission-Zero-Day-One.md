@@ -16,7 +16,7 @@ Shall we discover the roles she needs?
 
 **Our hero and her twenty-eight queens.**
 
-Love. Air. Water. Food. Cloth. Home. Land. Energy. Plant. Animal. Seed. Clean. Guard. Health. Design. Signal. Technology. Transport. Space. Wisdom. Academy. Fun. Art. Justice. Community. Test. Challenge. History.
+Love. Air. Water. Food. Cloth. Home. Land. Energy. Plant. Animal. Seed. Clean. Guard. Health. Transport. Community. Academy. Wisdom. Fun. Art. Justice. Space. Design. Signal. Technology. Test. Challenge. History.
 
 Every queen cares for one of her needs.
 

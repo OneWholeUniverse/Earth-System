@@ -3,7 +3,7 @@
 <img width="1536" height="1024" alt="Cosmic Mountain Journey From Earth to Universe Gold Model" src="./images/mission-zero-paintaing.png" />
 
 
-**Destination** 
+**Destination**
 
 Location in spacetime where our universe is a five-star system.
 
@@ -28,7 +28,6 @@ Five-star location where every role is meeting its goal reliably and optimally.
 **Mission Zero Day One: Five-Star Earth System**
 
 Let’s take baby steps.  
-Let’s reach our first waypoint in spacetime where our Earth is a one-star system.  
 On our way, let’s not forget to enjoy playing the roles we love.  
 Pack a small bag.  
 Let’s go.  
