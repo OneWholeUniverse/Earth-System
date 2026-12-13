@@ -16,13 +16,13 @@ Shall we discover the roles she needs?
 
 **Our hero and her twenty-eight queens.**
 
-Love. Air. Water. Food. Cloth. Home. Land. Energy. Plant. Animal. Seed. Clean. Guard. Health. Transport. Community. Academy. Wisdom. Fun. Art. Justice. Space. Design. Signal. Technology. Test. Challenge. History.
+Love. Air. Water. Food. Cloth. Home. Land. Energy. Plant. Animal. Seed. Clean. Guard. Health. Transport. Community. Academy. Wisdom. Fun. Art. Justice. Design. Signal. Technology. Space. Test. Challenge. History. 
 
 Every queen cares for one of her needs.
 
 *Follow her need. Feel her need. Meet her need. Repeat.*
 
----
+
 
 **Our queen and her five chiefs.**
 
@@ -34,7 +34,7 @@ A chief meets the need.
 
 *Follow her need. Feel her need. Meet her need. Repeat.*
 
----
+
 
 **Our chief and her five levels.** 
 
@@ -42,13 +42,13 @@ Training. Practicing. Proficient. Expert. Sensei.
 
 *Follow the need. Feel the need. Meet the need. Repeat.*
 
----
+
 
 **Our role and her five waypoints.** 
 
 Aligned. Mapped. Operational. Reliable. Optimal. 
 
----
+
 
 **What role would you love to play?**
 
@@ -115,5 +115,41 @@ Our adventure begins.
 Let’s keep taking baby steps.
 
 - [x]  We’ve restarted.
+
+---
+
+#### Most importantly, let’s have fun.
+
+**The Paragon Games.** 
+
+Our friendly competition with one question:
+
+Which role reaches her next waypoint first?
+
+First, not fast.  
+
+
+**Zero strings attached.**  
+
+Zero cruelty. Zero hostility. 
+
+Zero money. Zero borders. 
+
+Zero secrets. Zero deception. 
+
+Zero blame. Zero shame. Zero punishment. 
+
+Zero arrogance. Zero greed. 
+
+Zero coercion. Zero obligation.  
+
+
+**Let’s enjoy playing the roles we love together.**
+
+Pole pole.
+
+Let our games begin.
+
+**3…2…1…Zero 💥**
 
 ---
