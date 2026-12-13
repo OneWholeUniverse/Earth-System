@@ -115,8 +115,6 @@ Let’s keep taking baby steps.
 
 #### The Paragon Games.
 
-Most importantly, let’s have fun.
-
 Our friendly competition with one question:
 
 Which role reaches her next waypoint first?
@@ -139,7 +137,7 @@ Zero arrogance. Zero greed.
 Zero coercion. Zero obligation.  
 
 
-**Let’s enjoy playing the roles we love together.**
+Most importantly, let’s enjoy playing the roles we love together.
 
 Pole pole.
 
