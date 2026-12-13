@@ -1,10 +1,12 @@
-# Mission Zero Day One: Five-Star Earth System
+# The Paragon Games Day One
+
+## Five-Star Earth System
 
 <img width="1536" height="1024" alt="our-baby-and-her-twenty-eight-queens" src="./images/our-baby-and-her-twenty-eight-queens.png" />
 
 ### Where are we going today?
 
-#### ⭐️ ⭐️ Mapped
+#### Mapped ⭐️ ⭐️ 
 
 A location where we’ve mapped every needed role and its system, goal, actions and needs. 
 
@@ -57,7 +59,7 @@ Shall we reach it together?
 
 ---
 
-#### ⭐️ Aligned
+#### Aligned ⭐️ 
 
 A location where every needed role and its system are reset, realigned and restarted towards our five-star universe.
 
@@ -110,46 +112,6 @@ Our adventure begins.
 Let’s keep taking baby steps.
 
 - [ ]  We’ve restarted.
-
----
-
-#### The Paragon Games.
-
-Our friendly competition with one question:
-
-Which role reaches her next waypoint first?
-
-First, not fast.  
-
-
-**Zero strings attached.**  
-
-Zero cruelty. Zero hostility. 
-
-Zero money. Zero borders. 
-
-Zero secrets. Zero deception. 
-
-Zero blame. Zero shame. Zero punishment. 
-
-Zero arrogance. Zero greed. 
-
-Zero coercion. Zero obligation.  
-
-
-Most importantly, let’s enjoy playing the roles we love together.
-
-Pole pole.
-
-Light. Sound. Camera. 
-
-Action. 
-
-🎬 
-
-Let our games begin.
-
-**3…2…1…Zero 💥**
 
 ---
 
