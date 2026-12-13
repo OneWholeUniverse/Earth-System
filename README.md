@@ -1,6 +1,6 @@
 # Mission Zero
 
-<img width="1536" height="1024" alt="Cosmic Mountain Journey From Earth to Universe Gold Model" src="./images/mission-zero-paintaing.png" />
+<img width="1536" height="1024" alt="Cosmic Mountain Journey From Earth to Universe Gold Model" src="./images/mission-zero-painting.png" />
 
 
 ## Destination

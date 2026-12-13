@@ -2,7 +2,7 @@
 
 ## Five-Star Earth System
 
-<img width="1536" height="1024" alt="our-baby-and-her-twenty-eight-queens" src="./images/our-baby-and-her-twenty-eight-queens.png" />
+<img width="1536" height="1024" alt="our-baby-and-her-twenty-eight-queens" src="./images/our-hero-and-her-twenty-eight-queens.png" />
 
 ### Where are we going today?
 
