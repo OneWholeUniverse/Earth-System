@@ -118,9 +118,9 @@ Let’s keep taking baby steps.
 
 ---
 
-#### Most importantly, let’s have fun.
+#### The Paragon Games.
 
-**The Paragon Games.** 
+Most importantly, let’s have fun.
 
 Our friendly competition with one question:
 
@@ -147,6 +147,12 @@ Zero coercion. Zero obligation.
 **Let’s enjoy playing the roles we love together.**
 
 Pole pole.
+
+Light. Sound. Camera. 
+
+Action. 
+
+🎬 
 
 Let our games begin.
 
