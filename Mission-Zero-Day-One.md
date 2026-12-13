@@ -10,7 +10,9 @@ A location where we’ve mapped every needed role and its system, goal, actions 
 
 Let’s meet our hero — our prime human-baby role.
 
-Her goal is to thrive and explore her universe. 
+Her goal is to thrive and explore her universe.  
+
+She needs to be loved, cared for and free to explore.
 
 Shall we discover the roles she needs?
 
@@ -19,8 +21,6 @@ Shall we discover the roles she needs?
 Love. Air. Water. Food. Cloth. Home. Land. Energy. Plant. Animal. Seed. Clean. Guard. Health. Transport. Community. Academy. Wisdom. Fun. Art. Justice. Design. Signal. Technology. Space. Test. Challenge. History. 
 
 Every queen cares for one of her needs.
-
-She needs to be loved, cared for and free to explore.
 
 *Follow her need. Feel her need. Meet her need. Repeat.*
 
