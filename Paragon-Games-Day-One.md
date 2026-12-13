@@ -61,7 +61,7 @@ Shall we reach it together?
 
 #### Aligned ⭐️ 
 
-A location where every needed role and its system are reset, realigned and restarted towards our five-star universe.
+A location where every needed role and its system are reset, realigned and restarted towards our destination.
 
 Let’s take a few easy breaths together. 
 
