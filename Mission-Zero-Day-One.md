@@ -155,10 +155,8 @@ Let our games begin.
 
 ---
 
-Please continue playing the roles you love. 
+Let's continue playing the roles we love.
 
-Please stay healthy, peaceful, helpful and joyful. 
-
-I’m right here with you.
+Let's stay healthy, peaceful, helpful and joyful.
 
 😌🙏🏽❤️
