@@ -92,6 +92,6 @@ Let’s go.
 
 Pole pole.
 
-[Day One!](./Mission-Zero-Day-One.md)
+[Day One!](./Paragon-Games-Day-One.md)
 
 ------------------------------------------------------------------------
