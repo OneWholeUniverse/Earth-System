@@ -20,6 +20,8 @@ Love. Air. Water. Food. Cloth. Home. Land. Energy. Plant. Animal. Seed. Clean. G
 
 Every queen cares for one of her needs.
 
+She needs to be loved, cared for and free to explore.
+
 *Follow her need. Feel her need. Meet her need. Repeat.*
 
 
@@ -32,22 +34,15 @@ A queen feels our hero’s need.
 
 A chief meets the need.
 
-*Follow her need. Feel her need. Meet her need. Repeat.*
-
-
 
 **Our chief and her five levels.** 
 
 Training. Practicing. Proficient. Expert. Sensei. 
 
-*Follow the need. Feel the need. Meet the need. Repeat.*
-
-
 
 **Our role and her five waypoints.** 
 
 Aligned. Mapped. Operational. Reliable. Optimal. 
-
 
 
 **What role would you love to play?**
@@ -58,7 +53,7 @@ Describe what you see.
 
 Shall we reach it together?
 
-*Follow the need. Feel the need. Meet the need. Repeat.*
+*Follow our need. Feel our need. Meet our need. Repeat.*
 
 ---
 
@@ -82,7 +77,7 @@ If we can eat together, we can play together.
 
 If we can play together, we can enjoy this adventure together. 
 
-- [x]  We are at peace with each other.
+- [ ]  We are at peace with each other.
 
 **Two**
 
@@ -92,7 +87,7 @@ We’ve just been born into our beautiful human body.
 
 Our prime human-baby role begins. 
 
-- [x]  We’ve reset.
+- [ ]  We’ve reset.
 
 **One**
 
@@ -100,7 +95,7 @@ Together, let’s take another easy breath.
 
 Through the telescope of our mind, let’s look across spacetime towards our beautiful five-star universe.
 
-- [x]  We’ve realigned.
+- [ ]  We’ve realigned.
 
 **Zero** 
 
@@ -114,7 +109,7 @@ Our adventure begins.
 
 Let’s keep taking baby steps.
 
-- [x]  We’ve restarted.
+- [ ]  We’ve restarted.
 
 ---
 
@@ -159,3 +154,11 @@ Let our games begin.
 **3…2…1…Zero 💥**
 
 ---
+
+Please continue playing the roles you love. 
+
+Please stay healthy, peaceful, helpful and joyful. 
+
+I’m right here with you.
+
+😌🙏🏽❤️
