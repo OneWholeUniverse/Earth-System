@@ -117,6 +117,6 @@ Let’s keep taking baby steps.
 
 Let's continue playing the roles we love.
 
-Let's stay healthy, peaceful, helpful and joyful.
+Let's stay healthy, peaceful, helpful, hopeful and joyful.
 
 😌🙏🏽❤️
