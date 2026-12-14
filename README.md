@@ -107,6 +107,6 @@ Let’s go.
 Pole pole.
 
 
-[Day Zero!](./Paragon-Games-Day-One.md)
+[Day Zero!](./Paragon-Games-Day-Zero.md)
 
 ------------------------------------------------------------------------
