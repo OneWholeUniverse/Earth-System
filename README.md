@@ -5,10 +5,14 @@
 
 ## Destination
 
+*Where are we going?*
+
 Location in spacetime where our universe is a five-star system.
 
 
 ## Mission
+
+*How are we traveling?*
 
 Take the simplest, easiest and most enjoyable path of least effort to our destination.   
 Follow the need. Feel the need. Meet the need. Repeat.  
@@ -18,6 +22,8 @@ Pole pole.
 
 
 ## Waypoints
+
+*Where are we along the way?*
 
 **Aligned** ⭐️ 
 
@@ -42,15 +48,13 @@ Location where every needed role is meeting its goal reliably and optimally.
 
 ## Play
 
-Let’s have fun along the way.
+*How are we enjoying our adventure?*
 
-The Paragon Games. 
-
-Our friendly competition with one question:
+**The Paragon Games.**
 
 Our friendly competition with one question:
 
-***Which needed role reaches her next waypoint first?***
+*Which needed role reaches her next waypoint first?*
 
 First, not fast. 
 
@@ -68,21 +72,31 @@ Zero arrogance. Zero greed.
 
 Zero coercion. Zero obligation.
 
+Day Minus One: Yesterday.
+
+Day Zero: Today.
+
+Day Plus One: Tomorrow.
+
 Most importantly, let’s enjoy playing the roles we love together.
 
 Pole pole.
 
+## Story
+
+*What’s happening where?* 
+
+**Live History.**
+
 Light. Sound. Camera. 
 
-Action. 
-
-🎬 
+Action. 🎬 
 
 Let our games begin.
 
-**3…2…1…Zero 💥**
+#### 3…2…1…Zero 💥
 
-## The Paragon Games Day One
+## The Paragon Games Day Zero: Today
 
 Let’s reach our five-star Earth System.
 
@@ -92,6 +106,7 @@ Let’s go.
 
 Pole pole.
 
-[Day One!](./Paragon-Games-Day-One.md)
+
+[Day Zero!](./Paragon-Games-Day-One.md)
 
 ------------------------------------------------------------------------
