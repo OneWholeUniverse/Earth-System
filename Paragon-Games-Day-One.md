@@ -1,14 +1,14 @@
-# The Paragon Games Day One
+# The Paragon Games Day Zero: Today
 
-## Five-Star Earth System
+## Reach Five-Star Earth System
 
 <img width="1536" height="1024" alt="our-baby-and-her-twenty-eight-queens" src="./images/our-hero-and-her-twenty-eight-queens.png" />
 
 ### Where are we going today?
 
-#### Mapped ⭐️ ⭐️ 
+## Mapped ⭐️ ⭐️ 
 
-A location where we’ve mapped every needed role and its system, goal, actions and needs. 
+Location where we’ve mapped every needed role and its system, goal, actions and needs. 
 
 Let’s meet our hero — our prime human-baby role.
 
@@ -59,9 +59,9 @@ Shall we reach it together?
 
 ---
 
-#### Aligned ⭐️ 
+## Aligned ⭐️ 
 
-A location where every needed role and its system are reset, realigned and restarted towards our destination.
+Location where every needed role and its system are reset, realigned and restarted towards our destination.
 
 Let’s take a few easy breaths together. 
 
