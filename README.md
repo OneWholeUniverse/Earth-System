@@ -48,11 +48,13 @@ The Paragon Games.
 
 Our friendly competition with one question:
 
-Which needed role reaches her next waypoint first?
+Our friendly competition with one question:
+
+***Which needed role reaches her next waypoint first?***
 
 First, not fast. 
 
-### Zero strings attached. 
+Zero strings attached. 
 
 Zero cruelty. Zero hostility. 
 
@@ -80,11 +82,9 @@ Let our games begin.
 
 **3…2…1…Zero 💥**
 
+## The Paragon Games Day One
 
-
-## Game Day One: Five-Star Earth System
-
-Let’s take baby steps. 
+Let’s reach our five-star Earth System.
 
 Pack a small bag. 
 
