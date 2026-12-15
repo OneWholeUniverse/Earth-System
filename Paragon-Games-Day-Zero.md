@@ -28,16 +28,16 @@ Every queen cares for one of her needs.
 
 
 
-**Our queen and her five chiefs.**
+**Our queen and her five captains.**
 
 Challenging. Designing. Building. Testing. Operating.
 
 A queen feels our hero’s need.
 
-A chief meets the need.
+A captain meets the need.
 
 
-**Our chief and her five levels.** 
+**Our captain and her five levels.** 
 
 Training. Practicing. Proficient. Expert. Sensei. 
 
