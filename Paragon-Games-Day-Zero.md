@@ -59,11 +59,11 @@ Shall we reach it together?
 
 #### Our Queens
 
-As a Fun Queen, I’m ensuring every hero is enjoying playing her roles.
-
-As a History Queen, I’m ensuring every role’s story is being preserved.
-
 As a Signal Queen, I’m ensuring every role is being heard.
+
+As a History Queen, I’m ensuring every signal of every role is being preserved.
+
+As a Fun Queen, I’m ensuring every hero is enjoying playing her roles.
 
 ---
 
