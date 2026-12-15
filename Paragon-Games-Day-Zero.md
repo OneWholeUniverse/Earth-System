@@ -37,12 +37,12 @@ A queen feels our hero’s need.
 A captain meets the need.
 
 
-**Our captain and her five levels.** 
+**Our role's five levels.** 
 
 Training. Practicing. Proficient. Expert. Sensei. 
 
 
-**Our role and her five waypoints.** 
+**Our role's five waypoints.** 
 
 Aligned. Mapped. Operational. Reliable. Optimal. 
 
@@ -56,6 +56,14 @@ Describe what you see.
 Shall we reach it together?
 
 *Follow our need. Feel our need. Meet our need. Repeat.*
+
+#### Our Queens
+
+As a Fun Queen, I’m ensuring every hero is enjoying playing her roles.
+
+As a History Queen, I’m ensuring every role’s story is being preserved.
+
+As a Signal Queen, I’m ensuring every role is being heard.
 
 ---
 
