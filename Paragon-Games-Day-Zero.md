@@ -37,7 +37,7 @@ A queen feels our hero’s need.
 A captain meets the need.
 
 
-**Our role's five levels.** 
+**Our supporting role's five levels.** 
 
 Training. Practicing. Proficient. Expert. Sensei. 
 
