@@ -44,8 +44,27 @@ Training. Practicing. Proficient. Expert. Sensei.
 
 **Our role's five waypoints.** 
 
-Aligned. Mapped. Operational. Reliable. Optimal. 
+⭐️ Aligned. 
 
+⭐️ ⭐️ Mapped. 
+
+⭐️ ⭐️ ⭐️ Operational. 
+
+⭐️ ⭐️ ⭐️ ⭐️ Reliable. 
+
+⭐️ ⭐️ ⭐️ ⭐️ ⭐️ Optimal. 
+
+**We celebrate every hero at each waypoint with an award.**
+
+### ⭐️ Nebula
+
+### ⭐️ ⭐️ Tara
+
+### ⭐️ ⭐️ ⭐️ Nova
+
+### ⭐️ ⭐️ ⭐️ ⭐️ Supernova
+
+### ⭐️ ⭐️ ⭐️ ⭐️ ⭐️ Deva
 
 **What role would you love to play?**
 
