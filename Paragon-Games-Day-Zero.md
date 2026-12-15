@@ -77,7 +77,7 @@ Training. Practicing. Proficient. Expert. Sensei.
 <img width="1536" height="1024" alt="our-baby-and-her-twenty-eight-queens" src="./images/deva/DevaBadgeModel.jpg" />
 
 
-**What role would you love to play?**
+**What supporting role would you love to play?**
 
 See yourself playing your role at our destination.
 
