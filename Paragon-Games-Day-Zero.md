@@ -58,13 +58,24 @@ Training. Practicing. Proficient. Expert. Sensei.
 
 ### ⭐️ Nebula
 
+<img width="1536" height="1024" alt="our-baby-and-her-twenty-eight-queens" src="./images/deva/NebulaBadgeModel.png" />
+
 ### ⭐️ ⭐️ Tara
+
+<img width="1536" height="1024" alt="our-baby-and-her-twenty-eight-queens" src="./images/deva/TaraBadgeModel.png" />
 
 ### ⭐️ ⭐️ ⭐️ Nova
 
+<img width="1536" height="1024" alt="our-baby-and-her-twenty-eight-queens" src="./images/deva/NovaBadgeModel.png" />
+
 ### ⭐️ ⭐️ ⭐️ ⭐️ Supernova
 
+<img width="1536" height="1024" alt="our-baby-and-her-twenty-eight-queens" src="./images/deva/SueprnovaBadgeModel.png" />
+
 ### ⭐️ ⭐️ ⭐️ ⭐️ ⭐️ Deva
+
+<img width="1536" height="1024" alt="our-baby-and-her-twenty-eight-queens" src="./images/deva/DevaBadgeModel.png" />
+
 
 **What role would you love to play?**
 
