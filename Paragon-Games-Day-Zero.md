@@ -16,7 +16,7 @@ Her goal is to thrive and explore her universe.
 
 She needs to be loved, cared for and free to explore.
 
-Shall we discover the roles she needs?
+Shall we discover the supporting roles she needs?
 
 **Our hero and her twenty-eight queens.**
 
