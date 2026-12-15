@@ -88,11 +88,16 @@ Pole pole.
 
 **Live History.**
 
-Light. Sound. Camera. 
+Light. 💡
 
-Action. 🎬 
+Sound. 🎙️
 
-Let our games begin.
+Camera. 🎥
+
+Action. 🎬
+
+
+#### Let the Paragon Games begin.
 
 #### 3…2…1…Zero 💥
 
