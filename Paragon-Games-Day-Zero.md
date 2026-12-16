@@ -44,17 +44,17 @@ A captain meets the need.
 Training. Practicing. Proficient. Expert. Sensei. 
 
 
-**Every role has five waypoints.** 
+**Our role has five waypoints.** 
 
-⭐️ Aligned. 
+⭐️ Aligned: All supporting roles and systems she needs are aligned towards our destination. 
 
-⭐️ ⭐️ Mapped. 
+⭐️ ⭐️ Mapped:  All supporting roles and systems she needs are mapped. 
 
-⭐️ ⭐️ ⭐️ Operational. 
+⭐️ ⭐️ ⭐️ Operational:  All  supporting roles she needs are meeting their goals. 
 
-⭐️ ⭐️ ⭐️ ⭐️ Reliable. 
+⭐️ ⭐️ ⭐️ ⭐️ Reliable: All supporting roles she needs are meeting their goals reliably. 
 
-⭐️ ⭐️ ⭐️ ⭐️ ⭐️ Optimal. 
+⭐️ ⭐️ ⭐️ ⭐️ ⭐️ Optimal: All supporting roles she needs are meeting their goals reliably and optimally.
 
 **We celebrate every hero’s arrival at each waypoint with an award.**
 
