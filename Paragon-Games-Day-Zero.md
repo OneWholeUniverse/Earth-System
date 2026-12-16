@@ -2,7 +2,7 @@
 
 ## Reach Five-Star Earth System
 
-<img width="1536" height="1024" alt="our-baby-and-her-twenty-eight-queens" src="./images/our-hero-and-her-twenty-eight-queens.jpg" />
+<img width="1536" height="1024" alt="our-baby-and-her-twenty-eight-queens" src="./images/our-hero-and-her-queens.jpg" />
 
 ### Where are we going today?
 
@@ -58,26 +58,8 @@ Training. Practicing. Proficient. Expert. Sensei.
 
 **We celebrate every hero’s arrival at each waypoint with an award.**
 
-### ⭐️ Nebula
-
-<img width="1536" height="1024" alt="our-baby-and-her-twenty-eight-queens" src="./images/deva/NebulaBadgeModel.jpg" />
-
-### ⭐️ ⭐️ Tara
-
-<img width="1536" height="1024" alt="our-baby-and-her-twenty-eight-queens" src="./images/deva/TaraBadgeModel.jpg" />
-
-### ⭐️ ⭐️ ⭐️ Nova
-
-<img width="1536" height="1024" alt="our-baby-and-her-twenty-eight-queens" src="./images/deva/NovaBadgeModel.jpg" />
-
-### ⭐️ ⭐️ ⭐️ ⭐️ Supernova
-
-<img width="1536" height="1024" alt="our-baby-and-her-twenty-eight-queens" src="./images/deva/SueprnovaBadgeModel.jpg" />
-
-### ⭐️ ⭐️ ⭐️ ⭐️ ⭐️ Deva
-
-<img width="1536" height="1024" alt="our-baby-and-her-twenty-eight-queens" src="./images/deva/DevaBadgeModel.jpg" />
-
+<img width="1536" height="1024" alt="our-baby-and-her-twenty-eight-queens" src="./images/our-hero-and-her-waypoints.jpg" />
+  
 
 **What supporting roles would you love to play?**
 
