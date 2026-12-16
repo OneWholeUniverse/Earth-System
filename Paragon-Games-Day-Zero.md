@@ -18,17 +18,19 @@ She needs to be loved, cared for and free to explore.
 
 Shall we discover the supporting roles she needs?
 
-**Our hero and her twenty-eight queens.**
+**Our hero and her queens.**
 
 Love. Air. Water. Food. Cloth. Home. Land. Energy. Plant. Animal. Seed. Clean. Guard. Health. Transport. Community. Academy. Wisdom. Fun. Art. Justice. Design. Signal. Technology. Space. Test. Challenge. History. 
 
 Every queen cares for one of her needs.
 
+We'll create new roles and systems as needed.
+
 *Follow her need. Feel her need. Meet her need. Repeat.*
 
 
 
-**Our queen and her five captains.**
+**Our queen and her captains.**
 
 Challenging. Designing. Building. Testing. Operating.
 
@@ -37,12 +39,12 @@ A queen feels our hero’s need.
 A captain meets the need.
 
 
-**Our supporting role's five levels.** 
+**Every supporting role has five levels.** 
 
 Training. Practicing. Proficient. Expert. Sensei. 
 
 
-**Our role's five waypoints.** 
+**Every role has five waypoints.** 
 
 ⭐️ Aligned. 
 
@@ -54,7 +56,7 @@ Training. Practicing. Proficient. Expert. Sensei.
 
 ⭐️ ⭐️ ⭐️ ⭐️ ⭐️ Optimal. 
 
-**We celebrate every hero at each waypoint with an award.**
+**We celebrate every hero’s arrival at each waypoint with an award.**
 
 ### ⭐️ Nebula
 
@@ -77,7 +79,7 @@ Training. Practicing. Proficient. Expert. Sensei.
 <img width="1536" height="1024" alt="our-baby-and-her-twenty-eight-queens" src="./images/deva/DevaBadgeModel.jpg" />
 
 
-**What supporting role would you love to play?**
+**What supporting roles would you love to play?**
 
 See yourself playing your role at our destination.
 
@@ -89,13 +91,63 @@ Shall we reach it together?
 
 #### Our Queens
 
-As a Signal Queen, I’m ensuring every role is being heard.
+As a Queen, I’m ensuring every hero is thriving, playing the roles she loves and freely exploring her universe.
 
-As a History Queen, I’m ensuring every signal of every role is being preserved.
+As a Love Queen, I’m ensuring every hero is feeling loved.
 
-As a Fun Queen, I’m ensuring every hero is enjoying playing her roles.
+As an Air Queen, I’m ensuring every hero is breathing clean, fresh air. 
 
----
+As a Water Queen, I’m ensuring every hero is drinking clean, fresh water. 
+
+As a Food Queen, I’m ensuring every hero is eating fresh, delicious, nourishing food.
+
+As a Cloth Queen, I’m ensuring every hero is wearing comfortable, beautiful clothing.
+
+As a Home Queen, I’m ensuring every hero is living in a safe, comfortable, beautiful home. 
+
+As a Land Queen, I’m ensuring every hero is living on thriving land. 
+
+As an Energy Queen, I’m ensuring every hero is enjoying clean, abundant energy. 
+
+As a Plant Queen, I’m ensuring every plant is thriving.
+
+As an Animal Queen, I’m ensuring every animal is thriving.
+
+As a Seed Queen, I’m ensuring life continues to thrive across generations.
+
+As a Clean Queen, I’m ensuring every hero is living in clean, healthy surroundings. 
+
+As a Guard Queen, I’m ensuring every hero is living safely and freely. 
+
+As a Health Queen, I’m ensuring every hero is enjoying good health and fitness. 
+
+As a Transport Queen, I’m ensuring every hero is moving freely, safely and comfortably. 
+
+As a Community Queen, I’m ensuring every hero belongs to a loving, supportive community.
+
+As an Academy Queen, I’m ensuring every hero loves learning and mastering skills.
+
+As a Wisdom Queen, I’m ensuring every hero has the wisdom and freedom to make her own decisions.
+
+As a Fun Queen, I’m ensuring every hero is having fun.
+
+As an Art Queen, I’m ensuring every hero is enjoying, creating and practicing the art she loves.
+
+As a Justice Queen, I’m ensuring every hero is being treated fairly and compassionately.
+
+As a Design Queen, I’m ensuring every system is designed to meet every hero’s needs.
+
+As a Signal Queen, I’m ensuring every hero is being heard. 
+
+As a Technology Queen, I’m ensuring every hero has the technology she needs.  
+
+As a Space Queen, I’m ensuring every hero is freely exploring her universe.
+
+As a Test Queen, I’m ensuring every system is serving every hero reliably and optimally.
+
+As a Challenge Queen, I’m ensuring every system is evolving with every hero’s needs.
+
+As a History Queen, I’m ensuring every hero’s story is being preserved. 
 
 ## Aligned ⭐️ 
 
