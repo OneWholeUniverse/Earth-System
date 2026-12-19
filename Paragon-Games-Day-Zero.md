@@ -4,11 +4,11 @@
 
 <img width="1536" height="1024" alt="our-baby-and-her-twenty-eight-queens" src="./images/our-hero-and-her-queens.jpg" />
 
-### Where are we going today?
+## Where are we going today?
 
-## Mapped ⭐️ ⭐️ 
+Location where every needed role is meeting its goal reliably and optimally. 
 
-Location where we’ve mapped every needed role and its system, goal, actions and needs. 
+## Our Hero
 
 Let’s meet our hero — our prime human-baby role.
 
@@ -20,46 +20,55 @@ Shall we discover the supporting roles she needs?
 
 **Our hero and her queens.**
 
-Love. Air. Water. Food. Cloth. Home. Land. Energy. Plant. Animal. Seed. Clean. Guard. Health. Transport. Community. Academy. Wisdom. Fun. Art. Justice. Design. Signal. Technology. Space. Test. Challenge. History. 
-
 Every queen cares for one of her needs.
+
+Love. 
+
+Air. Water. Food. Cloth. Home. Clean. 
+
+Land. Plant. Animal. Seed. Energy. 
+
+Guard. Health. Transport. Community. Justice. 
+
+Academy. Wisdom. Fun. Art. 
+
+Signal. Technology. Space. 
+
+Challenge. Design. Test.
+
+History. 
 
 We'll create new roles and systems as needed.
 
 *Follow her need. Feel her need. Meet her need. Repeat.*
 
-
-
 **Our queen and her captains.**
-
-Challenging. Designing. Building. Testing. Operating.
 
 A queen feels our hero’s need.
 
 A captain meets the need.
 
+Challenging. Designing. Building. Testing. Operating.
 
-**Every supporting role has five levels.** 
+**Every supporting role has five proficiency levels.** 
 
 Training. Practicing. Proficient. Expert. Sensei. 
 
+**Every role has five waypoints.** 
 
-**Our role has five waypoints.** 
+Aligned ⭐️: All supporting roles and systems she needs are aligned towards our destination. 
 
-⭐️ Aligned: All supporting roles and systems she needs are aligned towards our destination. 
+Mapped ⭐️⭐️: All supporting roles and systems she needs are mapped. 
 
-⭐️ ⭐️ Mapped:  All supporting roles and systems she needs are mapped. 
+Operational ⭐️⭐️⭐️: All supporting roles she needs are meeting their goals. 
 
-⭐️ ⭐️ ⭐️ Operational:  All  supporting roles she needs are meeting their goals. 
+Reliable ⭐️⭐️⭐️⭐️: All supporting roles she needs are meeting their goals reliably.
 
-⭐️ ⭐️ ⭐️ ⭐️ Reliable: All supporting roles she needs are meeting their goals reliably. 
+Optimal ⭐️⭐️⭐️⭐️⭐️: All supporting roles she needs are meeting their goals reliably and optimally.
 
-⭐️ ⭐️ ⭐️ ⭐️ ⭐️ Optimal: All supporting roles she needs are meeting their goals reliably and optimally.
-
-**We celebrate every hero’s arrival at each waypoint with an award.**
+We celebrate every hero’s arrival at each waypoint with an award.
 
 <img width="1536" height="1024" alt="our-baby-and-her-twenty-eight-queens" src="./images/our-hero-and-her-waypoints.jpg" />
-  
 
 **What supporting roles would you love to play?**
 
@@ -87,9 +96,9 @@ As a Cloth Queen, I’m ensuring every hero is wearing comfortable, beautiful cl
 
 As a Home Queen, I’m ensuring every hero is living in a safe, comfortable, beautiful home. 
 
-As a Land Queen, I’m ensuring every hero is living on thriving land. 
+As a Clean Queen, I’m ensuring every hero is living in clean, healthy surroundings. 
 
-As an Energy Queen, I’m ensuring every hero is enjoying clean, abundant energy. 
+As a Land Queen, I’m ensuring every hero is living on thriving land. 
 
 As a Plant Queen, I’m ensuring every plant is thriving.
 
@@ -97,7 +106,7 @@ As an Animal Queen, I’m ensuring every animal is thriving.
 
 As a Seed Queen, I’m ensuring life continues to thrive across generations.
 
-As a Clean Queen, I’m ensuring every hero is living in clean, healthy surroundings. 
+As an Energy Queen, I’m ensuring every hero is enjoying clean, abundant energy. 
 
 As a Guard Queen, I’m ensuring every hero is living safely and freely. 
 
@@ -107,6 +116,8 @@ As a Transport Queen, I’m ensuring every hero is moving freely, safely and com
 
 As a Community Queen, I’m ensuring every hero belongs to a loving, supportive community.
 
+As a Justice Queen, I’m ensuring every hero is being treated fairly and compassionately.
+
 As an Academy Queen, I’m ensuring every hero loves learning and mastering skills.
 
 As a Wisdom Queen, I’m ensuring every hero has the wisdom and freedom to make her own decisions.
@@ -115,21 +126,19 @@ As a Fun Queen, I’m ensuring every hero is having fun.
 
 As an Art Queen, I’m ensuring every hero is enjoying, creating and practicing the art she loves.
 
-As a Justice Queen, I’m ensuring every hero is being treated fairly and compassionately.
-
-As a Design Queen, I’m ensuring every system is designed to meet every hero’s needs.
-
 As a Signal Queen, I’m ensuring every hero is being heard. 
 
 As a Technology Queen, I’m ensuring every hero has the technology she needs.  
 
 As a Space Queen, I’m ensuring every hero is freely exploring her universe.
 
-As a Test Queen, I’m ensuring every system is serving every hero reliably and optimally.
-
 As a Challenge Queen, I’m ensuring every system is evolving with every hero’s needs.
 
-As a History Queen, I’m ensuring every hero’s story is being preserved. 
+As a Design Queen, I’m ensuring every system is designed to meet every hero’s needs.
+
+As a Test Queen, I’m ensuring every system is serving every hero reliably and optimally.
+
+As a History Queen, I’m ensuring every hero’s story is being preserved.
 
 ## Aligned ⭐️ 
 
@@ -184,6 +193,16 @@ Our adventure begins.
 Let’s keep taking baby steps.
 
 - [ ]  We’ve restarted.
+
+## Aligned ⭐️ 
+
+## Mapped ⭐️ ⭐️ 
+
+## Operational ⭐️ ⭐️ ⭐️
+
+## Reliable ⭐️ ⭐️ ⭐️ ⭐️
+
+## Optimal ⭐️ ⭐️ ⭐️ ⭐️
 
 ---
 
