@@ -42,6 +42,8 @@ We'll create new roles and systems as needed.
 
 *Follow her need. Feel her need. Meet her need. Repeat.*
 
+<img width="1536" height="1024" alt="six-nurturing-queens" src="./images/hero-and-six-nurturing-queens.jpg" />
+
 **Our queen and her captains.**
 
 A queen feels our hero’s need.
@@ -50,21 +52,35 @@ A captain meets the need.
 
 Challenging. Designing. Building. Testing. Operating.
 
+<img width="1536" height="1024" alt="water-queen-and-her-captains" src="./images/our-water-queen-and-her-captains.jpg" />
+
 **Every supporting role has five proficiency levels.** 
 
 Training. Practicing. Proficient. Expert. Sensei. 
+
+<img width="1536" height="1024" alt="role-and-her-levels" src="./images/our-supporting-role-and-her-levels.jpg" />
 
 **Every role has five waypoints.** 
 
 Aligned ⭐️: All supporting roles and systems she needs are aligned towards our destination. 
 
+<img width="1536" height="1024" alt="aligned" src="./images/waypoints/aligned.jpg" />
+
 Mapped ⭐️⭐️: All supporting roles and systems she needs are mapped. 
+
+<img width="1536" height="1024" alt="mapped" src="./images/waypoints/mapped.jpg" />
 
 Operational ⭐️⭐️⭐️: All supporting roles she needs are meeting their goals. 
 
+<img width="1536" height="1024" alt="operational" src="./images/waypoints/operational.jpg" />
+
 Reliable ⭐️⭐️⭐️⭐️: All supporting roles she needs are meeting their goals reliably.
 
+<img width="1536" height="1024" alt="reliable" src="./images/waypoints/reliable.jpg" />
+
 Optimal ⭐️⭐️⭐️⭐️⭐️: All supporting roles she needs are meeting their goals reliably and optimally.
+
+<img width="1536" height="1024" alt="optimal" src="./images/waypoints/optimal.jpg" />
 
 We celebrate every hero’s arrival at each waypoint with an award.
 
@@ -193,8 +209,6 @@ Our adventure begins.
 Let’s keep taking baby steps.
 
 - [ ]  We’ve restarted.
-
-## Aligned ⭐️ 
 
 ## Mapped ⭐️ ⭐️ 
 
