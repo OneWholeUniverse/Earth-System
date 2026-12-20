@@ -84,7 +84,7 @@ Optimal ⭐️⭐️⭐️⭐️⭐️: All supporting roles she needs are meeti
 
 We celebrate every hero’s arrival at each waypoint with an award.
 
-<img width="1536" height="1024" alt="our-baby-and-her-twenty-eight-queens" src="./images/our-hero-and-her-waypoints.jpg" />
+<img width="1536" height="1024" alt="our-baby-and-her-twenty-eight-queens" src="./images/waypoints/our-hero-and-her-waypoints.jpg" />
 
 **What supporting roles would you love to play?**
 
