@@ -1,8 +1,8 @@
-# The Paragon Games Day Zero: Today
+# The Paragon Games Day One: Today
 
-## Reach Five-Star Earth System
+## Goal: Reach Five-Star Earth System
 
-<img width="1536" height="1024" alt="our-baby-and-her-twenty-eight-queens" src="./images/our-hero-and-her-queens.jpg" />
+<img width="1536" height="1024" alt="our-baby-and-her-twenty-eight-queens" src="./images/our-hero-her-queens-and-captains.jpg" />
 
 ## Where are we going today?
 
@@ -50,7 +50,7 @@ A queen feels our hero’s need.
 
 A captain meets the need.
 
-Challenging. Designing. Building. Testing. Operating.
+Challenging. Designing. Building. Operating. Testing.
 
 <img width="1536" height="1024" alt="water-queen-and-her-captains" src="./images/our-water-queen-and-her-captains.jpg" />
 

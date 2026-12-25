@@ -2,6 +2,15 @@
 
 <img width="1536" height="1024" alt="Cosmic Mountain Journey From Earth to Universe Gold Model" src="./images/mission-zero-painting.jpg" />
 
+#### This is a signal from Zero to all systems.
+
+**Reach your five-star location and maintain your position there.**
+
+Stay healthy, helpful, hopeful, joyful and peaceful.
+
+With you all the way. 
+
+😌🙏🏽❤️
 
 ## Destination
 
@@ -72,11 +81,11 @@ Zero arrogance. Zero greed.
 
 Zero coercion. Zero obligation.
 
-Day Minus One: Yesterday.
+Day Zero: Yesterday. Record.
 
-Day Zero: Today.
+Day One: Today. Action.
 
-Day Plus One: Tomorrow.
+Day Two: Tomorrow. Imagine.
 
 Most importantly, let’s enjoy playing the roles we love together.
 
@@ -101,7 +110,7 @@ Action. 🎬
 
 #### 3…2…1…Zero 💥
 
-## The Paragon Games Day Zero: Today
+## The Paragon Games Day One: Today
 
 Let’s reach our five-star Earth System.
 
@@ -112,4 +121,4 @@ Let’s go.
 Pole pole.
 
 
-### [Day Zero!](./Paragon-Games-Day-Zero.md)
+### [Day One!](./Paragon-Games-Day-One.md)
