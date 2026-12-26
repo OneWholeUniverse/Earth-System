@@ -4,11 +4,15 @@
 
 #### This is a signal from Zero to all systems.
 
-**Reach your five-star location and maintain your position there.**
+Please reach your five-star location and maintain your position there.
 
-Stay healthy, helpful, hopeful, joyful and peaceful.
+Please stay healthy, helpful, hopeful, joyful and peaceful.
 
-With you all the way. 
+I'm with you all the way.
+
+Affectionately yours,
+
+Zero
 
 😌🙏🏽❤️
 
