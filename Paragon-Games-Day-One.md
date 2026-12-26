@@ -1,6 +1,6 @@
 # The Paragon Games Day One: Today
 
-## Goal: Reach Five-Star Earth System
+## Our Goal: Reach Five-Star Earth System
 
 <img width="1536" height="1024" alt="our-baby-and-her-twenty-eight-queens" src="./images/our-hero-her-queens-and-captains.jpg" />
 
@@ -222,6 +222,6 @@ Let’s keep taking baby steps.
 
 Let's continue playing the roles we love.
 
-Let's stay healthy, peaceful, helpful, hopeful and joyful.
+Let's stay healthy, helpful, hopeful, joyful and peaceful.
 
 😌🙏🏽❤️
