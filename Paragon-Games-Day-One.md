@@ -1,4 +1,4 @@
-# The Paragon Games Day One: Today
+# Our Day One: Today
 
 ## Our Goal: Reach Five-Star Earth System
 
