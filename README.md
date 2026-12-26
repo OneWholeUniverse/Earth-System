@@ -12,14 +12,14 @@ With you all the way.
 
 😌🙏🏽❤️
 
-## Destination
+## Our Destination
 
 *Where are we going?*
 
 Location in spacetime where our universe is a five-star system.
 
 
-## Mission
+## Our Mission
 
 *How are we traveling?*
 
@@ -30,7 +30,7 @@ Record the story of every role.
 Pole pole.   
 
 
-## Waypoints
+## Our Waypoints
 
 *Where are we along the way?*
 
@@ -55,7 +55,7 @@ Location where every needed role is meeting its goal reliably.
 Location where every needed role is meeting its goal reliably and optimally.  
 
 
-## Play
+## Our Play
 
 *How are we enjoying our adventure?*
 
@@ -91,7 +91,7 @@ Most importantly, let’s enjoy playing the roles we love together.
 
 Pole pole.
 
-## Story
+## Our Story
 
 *What’s happening where?* 
 
@@ -121,4 +121,4 @@ Let’s go.
 Pole pole.
 
 
-### [Day One!](./Paragon-Games-Day-One.md)
+### [Our Day One!](./Paragon-Games-Day-One.md)
