@@ -8,6 +8,8 @@ Please reach your five-star location and maintain your position there.
 
 Please stay healthy, helpful, hopeful, joyful and peaceful.
 
+Please play the roles you love. 
+
 I'm with you all the way.
 
 Affectionately yours,
