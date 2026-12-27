@@ -85,7 +85,7 @@ Zero secrets. Zero deception.
 
 Zero blame. Zero shame. Zero punishment. 
 
-Zero arrogance. Zero greed. 
+Zero arrogance. Zero greed. Zero ownership.
 
 Zero coercion. Zero obligation.
 
