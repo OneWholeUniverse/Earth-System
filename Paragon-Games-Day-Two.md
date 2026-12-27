@@ -1,14 +1,16 @@
 # The Paragon Games Day Two
 
-## **Where shall we go next?**
+## Reach Five-Star Earth + ?
 
-Day Two:  + Moon System?
+### Where shall we go next?
 
-Day Three:  +  Mars System?
+\+ Moon System?
 
-Day Four:  + Europa System?
+\+ Mars System?
 
-Day Five:  + Titan System?
+\+ Europa System?
+
+\+ Titan System?
 
 ### **And then where?**
 
