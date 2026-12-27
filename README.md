@@ -4,11 +4,9 @@
 
 #### This is a signal from Zero to all systems.
 
-Please reach your five-star location and maintain your position there.
+Please play the five-star roles you love.
 
 Please stay healthy, helpful, hopeful, joyful and peaceful.
-
-Please play the roles you love. 
 
 What do you need?
 
@@ -120,7 +118,7 @@ Action. 🎬
 
 #### 3…2…1…Zero 💥
 
-## The Paragon Games Day One: Today
+## Our Day One: Today
 
 Let’s reach our five-star Earth System.
 
