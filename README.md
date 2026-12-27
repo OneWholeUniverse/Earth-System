@@ -77,15 +77,17 @@ First, not fast.
 
 Zero strings attached. 
 
-Zero cruelty. Zero hostility. 
+Zero cruelty. Zero hostility.
 
-Zero money. Zero borders. 
+Zero arrogance. Zero blame.
 
-Zero secrets. Zero deception. 
+Zero shame. Zero punishment.
 
-Zero blame. Zero shame. Zero punishment. 
+Zero secrets. Zero deception.
 
-Zero arrogance. Zero greed. Zero ownership.
+Zero greed. Zero ownership.
+
+Zero money. Zero borders.
 
 Zero coercion. Zero obligation.
 
