@@ -29,10 +29,14 @@ Location in spacetime where our universe is a five-star system.
 
 *How are we traveling?*
 
-Take the simplest, easiest and most enjoyable path of least effort to our destination.   
-Follow the need. Feel the need. Meet the need. Repeat.  
-Play the roles we love.  
-Record the story of every role.  
+Take the simplest, easiest and most enjoyable path of least effort to our destination.
+
+Follow the need. Feel the need. Meet the need. Repeat.
+
+Play the roles we love.
+
+Record the story of every role.
+
 Pole pole.   
 
 
@@ -129,4 +133,4 @@ Let’s go.
 Pole pole.
 
 
-### [Our Day One!](./Paragon-Games-Day-One.md)
+### [Day One!](./Paragon-Games-Day-One.md)
