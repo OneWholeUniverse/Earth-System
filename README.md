@@ -89,11 +89,11 @@ Zero money. Zero borders.
 
 Zero coercion. Zero obligation.
 
-Day Zero: Yesterday. Record.
+Day Zero: Yesterday. Enjoy our stories.
 
-Day One: Today. Action.
+Day One: Today. Play our roles.
 
-Day Two: Tomorrow. Imagine.
+Day Two: Tomorrow. Imagine our stories. 
 
 Most importantly, let’s enjoy playing the roles we love together.
 
