@@ -98,63 +98,63 @@ Shall we reach it together?
 
 #### Our Queens
 
-As a Queen, I’m ensuring every hero is thriving, playing the roles she loves and freely exploring her universe.
+As a Queen, I’m ensuring our hero is thriving, playing the roles she loves and freely exploring her universe.
 
-As a Love Queen, I’m ensuring every hero is feeling loved.
+As a Love Queen, I’m ensuring she is feeling loved.
 
-As an Air Queen, I’m ensuring every hero is breathing clean, fresh air. 
+As an Air Queen, I’m ensuring she is breathing clean, fresh air. 
 
-As a Water Queen, I’m ensuring every hero is drinking clean, fresh water. 
+As a Water Queen, I’m ensuring she is drinking clean, fresh water. 
 
-As a Food Queen, I’m ensuring every hero is eating fresh, delicious, nourishing food.
+As a Food Queen, I’m ensuring she is eating fresh, delicious, nourishing food.
 
-As a Cloth Queen, I’m ensuring every hero is wearing comfortable, beautiful clothing.
+As a Cloth Queen, I’m ensuring she is wearing comfortable, beautiful clothing.
 
-As a Home Queen, I’m ensuring every hero is living in a safe, comfortable, beautiful home. 
+As a Home Queen, I’m ensuring she is living in a safe, comfortable, beautiful home. 
 
-As a Clean Queen, I’m ensuring every hero is living in clean, healthy surroundings. 
+As a Clean Queen, I’m ensuring she is living in clean, healthy surroundings. 
 
-As a Land Queen, I’m ensuring every hero is living on thriving land. 
+As a Land Queen, I’m ensuring she is living on thriving land. 
 
 As a Plant Queen, I’m ensuring every plant is thriving.
 
 As an Animal Queen, I’m ensuring every animal is thriving.
 
-As a Seed Queen, I’m ensuring life continues to thrive across generations.
+As a Seed Queen, I’m ensuring life is thriving across generations.
 
-As an Energy Queen, I’m ensuring every hero is enjoying clean, abundant energy. 
+As an Energy Queen, I’m ensuring she is enjoying clean, abundant energy. 
 
-As a Guard Queen, I’m ensuring every hero is living safely and freely. 
+As a Guard Queen, I’m ensuring she is living safely and freely. 
 
-As a Health Queen, I’m ensuring every hero is enjoying good health and fitness. 
+As a Health Queen, I’m ensuring she is healthy and fit. 
 
-As a Transport Queen, I’m ensuring every hero is moving freely, safely and comfortably. 
+As a Transport Queen, I’m ensuring she is moving freely, safely and comfortably. 
 
-As a Community Queen, I’m ensuring every hero belongs to a loving, supportive community.
+As a Community Queen, I’m ensuring she belongs to a loving, supportive community.
 
-As a Justice Queen, I’m ensuring every hero is being treated fairly and compassionately.
+As a Justice Queen, I’m ensuring she is being treated fairly and compassionately.
 
-As an Academy Queen, I’m ensuring every hero loves learning and mastering skills.
+As an Academy Queen, I’m ensuring she is enjoying learning and mastering skills.
 
-As a Wisdom Queen, I’m ensuring every hero has the wisdom and freedom to make her own decisions.
+As a Wisdom Queen, I’m ensuring she has the wisdom and freedom to make her own decisions.
 
-As a Fun Queen, I’m ensuring every hero is having fun.
+As a Fun Queen, I’m ensuring she is having fun.
 
-As an Art Queen, I’m ensuring every hero is enjoying, creating and practicing the art she loves.
+As an Art Queen, I’m ensuring she is enjoying, creating and practicing the art she loves.
 
-As a Signal Queen, I’m ensuring every hero is being heard. 
+As a Signal Queen, I’m ensuring she is being heard. 
 
-As a Technology Queen, I’m ensuring every hero has the technology she needs.  
+As a Technology Queen, I’m ensuring she has the technology she needs.  
 
-As a Space Queen, I’m ensuring every hero is freely exploring her universe.
+As a Space Queen, I’m ensuring she is freely exploring her universe.
 
-As a Challenge Queen, I’m ensuring every system is evolving with every hero’s needs.
+As a Challenge Queen, I’m ensuring every system is evolving with her needs.
 
-As a Design Queen, I’m ensuring every system is designed to meet every hero’s needs.
+As a Design Queen, I’m ensuring every system is designed to meet her needs.
 
-As a Test Queen, I’m ensuring every system is serving every hero reliably and optimally.
+As a Test Queen, I’m ensuring every system is meeting her needs reliably and optimally.
 
-As a History Queen, I’m ensuring every hero’s story is being preserved.
+As a History Queen, I’m ensuring her story is being preserved.
 
 ## Aligned ⭐️ 
 
