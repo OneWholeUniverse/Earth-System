@@ -71,11 +71,9 @@ Location where every needed role is meeting its goal reliably and optimally.
 
 **The Paragon Games.**
 
-Our friendly competition with one question:
+Our friendly adventure with one question:
 
-*Which needed role reaches her next waypoint first?*
-
-First, not fast. 
+*How does a needed role reach her next waypoint?*
 
 Zero strings attached. 
 
@@ -93,11 +91,11 @@ Zero money. Zero borders.
 
 Zero coercion. Zero obligation.
 
-Day Zero: Yesterday. Enjoy our stories.
+Game Day Zero: Yesterday. Enjoy our stories.
 
-Day One: Today. Play our roles.
+Game Day One: Today. Play our roles.
 
-Day Two: Tomorrow. Imagine our stories. 
+Game Day Two: Tomorrow. Imagine our stories. 
 
 Most importantly, let’s enjoy playing the roles we love together.
 
@@ -122,7 +120,7 @@ Action. 🎬
 
 #### 3…2…1…Zero 💥
 
-## Our Day One: Today
+## Our Game Day One: Today
 
 Let’s reach our five-star Earth System.
 
