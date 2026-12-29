@@ -98,7 +98,7 @@ Shall we reach it together?
 
 #### Our Queens
 
-As a Queen, I’m ensuring our hero is thriving, playing the roles she loves and freely exploring her universe.
+As a Queen, I’m ensuring our hero is thriving, playing the five-star roles she loves and freely exploring her universe.
 
 As a Love Queen, I’m ensuring she is feeling loved.
 
