@@ -1,6 +1,6 @@
 # Our Day One: Today
 
-## Our Goal: Play Our Five-Star Roles
+## Our goal today: play our five-star roles
 
 <img width="1536" height="1024" alt="our-baby-and-her-twenty-eight-queens" src="./images/our-hero-her-queens-and-captains.jpg" />
 
