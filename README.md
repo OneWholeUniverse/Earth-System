@@ -31,7 +31,13 @@ Location in spacetime where our universe is a five-star system.
 
 Take the simplest, easiest and most enjoyable path of least effort to our destination.
 
-Follow the need. Feel the need. Meet the need. Repeat.
+Follow the need. 
+
+Feel the need. 
+
+Meet the need. 
+
+Repeat.
 
 Play the roles we love.
 
@@ -71,7 +77,7 @@ Location where every needed role is meeting its goal reliably and optimally.
 
 **The Paragon Games.**
 
-Our friendly adventure with one question:
+Our friendly game to answer one question:
 
 *How does a needed role reach her next waypoint?*
 
