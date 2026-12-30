@@ -2,7 +2,7 @@
 
 <img width="1536" height="1024" alt="Cosmic Mountain Journey From Earth to Universe Gold Model" src="./images/mission-zero-painting.jpg" />
 
-#### This is a signal from Zero to all systems.
+#### This is a signal from Zero to all systems in the universe. 
 
 Please play the five-star roles you love.
 
@@ -116,7 +116,7 @@ Camera. 🎥
 Action. 🎬
 
 
-#### Let the Paragon Games begin.
+#### Let our Paragon Games begin.
 
 #### 3…2…1…Zero 💥
 
